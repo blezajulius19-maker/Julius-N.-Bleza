@@ -28,5 +28,5 @@
 
 📞 Contact Me
 
-• 📧 Email: juliusbleza@example.com
+• 📧 Email: blezajulius19@gmail.com
 • 📱 Mobile: +63 9270199024
